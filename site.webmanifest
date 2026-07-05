@@ -1,0 +1,23 @@
+   {
+    "name": "FMRadio.lk",
+    "short_name": "FMRadio.lk",
+    "icons": [
+        {
+            "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1EY5hN40MAYHbYLovu_AUy8lw3ymsHxykiNkIfHw9FRhyphenhyphenmnahvFBNL52XZP1WjuJOdbXcg_qHSDpkHgemG2eESKlSlZbIuWTT0qBwv1bFvTIvH_Lnxq2043EhLY8LDtU1ZpBk0WpT0Fv1yA54bfl4shZn9dZJDCRmZGpAG0ukePaQda3IMMHNTcFdoXFC/s1600/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU-XJW3-fZS0FAcldPRSsUrL4n9H_K2RUurS-_UcmnYjWhridNLxKCEU-CFcbn2TJt6Cc6eNNoiYVJSPpsdbhTqnzIMdKJFsy2LK3P6q1uw7zWO6naH1EWxCZgU1jIQ_R4Z7E28IxpqaK0k6jOphcPkqDBoa_yAQDnygrMZKPi5HZDIl3iSASSizp-mL5I/s1600/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "theme_color": "#ffffff",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "prefer_related_applications": false,
+  "start_url": "https://www.fmradio.lk/"
+}
